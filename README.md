@@ -21,7 +21,7 @@ Check out the live demo of the Luxex website [here](https://md-sazzadul.github.i
 - **Smooth Scrolling:** Implemented smooth scrolling for better user navigation.
 - **Interactive Hamburger Menu:** A collapsible hamburger menu that ensures a seamless browsing experience on smaller screens.
 - **Form Validation:** Basic client-side form validation to ensure all required fields are filled out correctly.
-- **Interactive Add to Cart Button:** An engaging user interface with a dynamic "Add to Cart" button that provides immediate feedback when clicked.
+- **Persistent Shopping Cart:** Add multiple products, update quantities, remove items, and keep cart contents between pages and browser visits using local storage.
 
 
 ## **Suggested Improvements**

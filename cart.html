@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart - Luxex</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container">
+        <div class="logo"><a href="index.html">Luxex</a></div>
+        <nav class="nav-links" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Collection</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="hamburger" aria-label="Open Navigation"><span></span><span></span><span></span></div>
+      </div>
+    </header>
+    <main class="cart-page">
+      <h1>Your Shopping Cart</h1>
+      <div data-cart-page aria-live="polite"></div>
+      <a class="cart-continue" href="products.html">Continue shopping</a>
+    </main>
+    <script src="js/script.js"></script>
+  </body>
+</html>
